@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_bnt_genio",
-    "path":"sprites/spr_bnt_genio/spr_bnt_genio.yy",
+    "name":"spr_genio",
+    "path":"sprites/spr_genio/spr_genio.yy",
   },
   "spriteMaskId":null,
   "visible":true,
